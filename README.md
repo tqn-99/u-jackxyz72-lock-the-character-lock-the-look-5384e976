@@ -1,0 +1,7 @@
+# Lock the Character, Lock the Look
+
+[![make.fun · u-jackxyz72-lock-the-character-lock-the-look-5384e976](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+[![rank](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/tqn-99/u-jackxyz72-lock-the-character-lock-the-look-5384e976/rank.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+[![reward](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/tqn-99/u-jackxyz72-lock-the-character-lock-the-look-5384e976/reward.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+
+Kompetisi $2, 1 dibayar, deadline 15 Des 2026 19:00 WIB. `main.ts` menulis formula video AI 990/1000 karakter: reference sheet + jangkar identitas Pip (palet hex, proporsi), template shot, kontinuitas seed/reference/LoRA, profil suara + lip-sync fonem, level audio dB, QC upscale/interpolasi/deflicker, export, dan checklist troubleshooting. Deterministik, Node standard library saja: `MAKEFUN_OUTPUT_DIR=out node main.ts`.
